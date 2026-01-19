@@ -1,1 +1,1 @@
-aaa
+verze dokumentu 1.01
