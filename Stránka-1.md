@@ -1,1 +1,1 @@
-test* * * 1. 1. 1. 1. > > > > 
+test* aaaa*bbbb * 1. cccc 1. ddd1. 1. eeee > > > > 
