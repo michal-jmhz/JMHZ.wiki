@@ -1,3 +1,3 @@
-# Nadpis 1
-## Nadpis 2
-### Nadpis 3
+# Zápatí 1
+## Zápatí 2
+### Zápatí 3
